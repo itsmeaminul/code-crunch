@@ -1,0 +1,6 @@
+madam: Palindrome
+racecar: Palindrome
+1235321: Palindrome
+ABCD: Not Palindrome
+1234: Not Palindrome
+Bangladesh: Not Palindrome

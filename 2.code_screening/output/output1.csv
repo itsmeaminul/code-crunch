@@ -1,0 +1,11 @@
+name,text,is_palindrome
+A,madam,True
+B,raceCAr,True
+C,Bangladesh,False
+D,123.321,True
+E,aaDDaa,True
+F,Cat,False
+G,dog,False
+H,raceCAr,True
+I,Dinajpur,False
+J,1000.0001,True
